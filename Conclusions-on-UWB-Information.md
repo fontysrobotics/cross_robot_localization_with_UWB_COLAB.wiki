@@ -1,0 +1,1 @@
+The conclusions made based on the information presented - alternatives - choices
