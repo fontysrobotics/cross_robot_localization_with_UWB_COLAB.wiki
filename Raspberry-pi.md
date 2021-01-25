@@ -1,0 +1,1 @@
+information on raspberry and why we chose it - alternatives and whats important to keep in mind
