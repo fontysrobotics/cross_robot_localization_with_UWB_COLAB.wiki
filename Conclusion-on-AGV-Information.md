@@ -1,0 +1,1 @@
+Conclusions on the AGV information highlighted
