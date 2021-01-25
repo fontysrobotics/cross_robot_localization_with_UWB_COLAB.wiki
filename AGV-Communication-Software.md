@@ -1,0 +1,1 @@
+How why like this - other AGVs - Possibilities what features are implemented
