@@ -1,1 +1,0 @@
-Welcome to the cross_robot_localization_with_UWB_COLAB wiki!
