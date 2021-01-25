@@ -1,0 +1,1 @@
+Uart and how it works why it was chosen alternatives benefits (on system level no listener) disadvantages 
