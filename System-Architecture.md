@@ -1,0 +1,1 @@
+Diagram discussing the system and how it all connects - motivations
