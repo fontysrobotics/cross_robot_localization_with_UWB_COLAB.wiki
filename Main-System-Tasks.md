@@ -1,4 +1,4 @@
-Currently the CoLAB software is build up out of four python scripts. There is one main script (CoLAB_main.py) and three custom module scripts (CoLAB_config.py, CoLAB_sendLocation.py, CoLAB_restAPI_MiR.py). The main script uses the custom modules to preform specific tasks. More modules can be added to enable more functions of the CoLAB.
+Currently the CoLAB software is build up out of four python scripts. There is one main script (CoLAB_main.py) and three custom module scripts (CoLAB_config.py, CoLAB_sendLocation.py, CoLAB_restAPI_MiR.py). The main script uses the custom modules to perform specific tasks. More modules can be added to enable more functions of the CoLAB.
 
 ## CoLAB_main.py
 **locationHandler(msg)**\
