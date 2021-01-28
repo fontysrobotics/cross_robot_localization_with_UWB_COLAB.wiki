@@ -34,6 +34,7 @@ This function is used to create a MQTT client, connect the on_connect and on_mes
 
 ## CoLAB_config.py
 _This module is used to configure the main settings of the CoLAB software._\
+
 CoLAB ID, MQTT Broker address, Front UWB Tag USB name, Rear UWB Tag USB name, RestAPI specific settings and some test/simulation variables can be set in this script.
 
 ## CoLAB_sendLocation.py
