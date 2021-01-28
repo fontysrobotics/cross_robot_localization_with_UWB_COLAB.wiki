@@ -1,6 +1,8 @@
 Currently the CoLAB software is build up out of four python scripts. There is one main script (CoLAB_main.py) and three custom module scripts (CoLAB_config.py, CoLAB_sendLocation.py, CoLAB_restAPI_MiR.py). The main script uses the custom modules to perform specific tasks. More modules can be added to enable more functions of the CoLAB.
 > _The main python script and the custom module scripts should be in the same folder to make the code work._
 
+***
+
 ## CoLAB_main.py
 **locationHandler(msg)**\
 When a message is received in the ‘CRL/location’ topic, this function is called. This function will calculate the distance from the CoLAB this code is running on to the received location from another CoLAB. When a CoLAB is within a given boundary range from this CoLAB, the CoLAB ID will be stored in a list together with its location information.
@@ -32,10 +34,14 @@ When a message is published in a topic this CoLAB is subscribed to, this callbac
 **startMQTT()**\
 This function is used to create a MQTT client, connect the on_connect and on_message callbacks to it and connect to the broker (server). After connecting with the server, a new thread is created to run the MQTT client on.
 
+***
+
 ## CoLAB_config.py
 _This module is used to configure the main settings of the CoLAB software._
 
 CoLAB ID, MQTT Broker address, Front UWB Tag USB name, Rear UWB Tag USB name, RestAPI specific settings and some test/simulation variables can be set in this script.
+
+***
 
 ## CoLAB_sendLocation.py
 _This module is used to receive the location data from the UWB tags, process the data and publish the processed data on the MQTT network on a separate thread._
@@ -48,6 +54,8 @@ This function will create a new daemon thread and run the sendLocation function 
 
 **stopSending()**\
 This function will stop the daemon thread with the sendLocation running on it.
+
+***
 
 ## CoLAB_restAPI_MiR.py
 _This module is used to communicate with the AGV using RestAPI over ethernet._
