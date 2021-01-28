@@ -33,7 +33,7 @@ When a message is published in a topic this CoLAB is subscribed to, this callbac
 This function is used to create a MQTT client, connect the on_connect and on_message callbacks to it and connect to the broker (server). After connecting with the server, a new thread is created to run the MQTT client on.
 
 ## CoLAB_config.py
-_This module is used to configure the main settings of the CoLAB software._\
+_This module is used to configure the main settings of the CoLAB software._
 
 CoLAB ID, MQTT Broker address, Front UWB Tag USB name, Rear UWB Tag USB name, RestAPI specific settings and some test/simulation variables can be set in this script.
 
