@@ -1,5 +1,7 @@
 The main goal of the housing is to pack all the individual parts of the CoLAB controller in one case. The housing is also equipped with extra 
 
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing.png)
+
 ***
 
 ## Singel board computer
