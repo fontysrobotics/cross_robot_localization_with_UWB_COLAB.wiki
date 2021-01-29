@@ -32,17 +32,17 @@ The housing has four LEDs on the side to indicate the status of the CoLAB. What 
 
 ***
 
-## Fans
-
-
-The housing has a mounting place for two 30x30x10mm fans to keep the electronics cool. If less cooling power is needed, one or both fans can be replaced with partly open or completely closed covers. 
-
-***
-
 ## Power switch
 The housing has a rocker style power switch on the side to control the power for the Raspberry pi.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20Switch.png)
+
+***
+
+## Fans
+
+
+The housing has a mounting place for two 30x30x10mm fans to keep the electronics cool. If less cooling power is needed, one or both fans can be replaced with partly open or completely closed covers. 
 
 ***
 
