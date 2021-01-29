@@ -5,7 +5,7 @@ The main goal of the housing is to pack all the individual parts of the CoLAB co
 ***
 
 ## Singel board computer
-The housing has a mounting place for a Raspberry Pi 4 model B. The Raspberry Pi can be secured with four self-tapping screws. When the raspberry is mounted, the four USB ports and the ethernet port can be accessed from the outside of the housing. The other ports and GPIO pins are accessible on the inside of the housing.
+The housing has a mounting place for a Raspberry Pi 4 model B. The Raspberry Pi can be secured with four self-tapping screws. When the Raspberry is mounted, the four USB ports and the ethernet port can be accessed from the outside of the housing. The other ports and GPIO pins are accessible on the inside of the housing.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20RPi.png)
 
@@ -19,7 +19,7 @@ The PCB for supplying power to the CoLAB is mounted on three supports. The PCB i
 ***
 
 ## Emergency batteries
-The battery holder for the emergency batteries is mounted to the lid of the housing. This way the batteries will be mounted above the raspberry Pi to use the space inside the housing more efficient.
+The battery holder for the emergency batteries is mounted to the lid of the housing. This way the batteries will be mounted above the Raspberry Pi to use the space inside the housing more efficient.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20Battery.png)
 
