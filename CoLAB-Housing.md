@@ -47,6 +47,6 @@ The housing has a rocker style power switch on the side to control the power for
 ***
 
 ## Mounting holes
-The housing has four mounting holes to mount the housing with M5 screws or bolts.
+The housing has four mounting holes to mount the housing with M4 Socket head cap screws.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20mounting.png)
