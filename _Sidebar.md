@@ -21,7 +21,7 @@
 
 * [CoLAB Charging PCB](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Charging-PCB)
 * [CoLAB Controller](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Controller)
-* [CoLAB 3D Housing](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-3D-Housing)
+* [CoLAB Housing](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Housing)
 * [CoLAB Additional Components](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Additional-Components)
 
 # Design Architecture
