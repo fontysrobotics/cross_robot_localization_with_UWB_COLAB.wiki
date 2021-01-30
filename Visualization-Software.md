@@ -22,3 +22,5 @@ Using the matplotlib library a window with a graph inside could be created. Figu
 Figure 1 CoLAB visualisation
 To best interpret this visualisation look at the situation from above. The point 0,0 on the graph is the location of the local AGV. Any number of dots can appear on this graph. These points represent AGV’s nearby. When a dot appears on the point 0,2 (2 meters in front of the local AGV) this represents an AGV being right in front of the local AGV. When this other AGV’s move, the dots will move as well. With this plot the location of the all of the AGV’s relative to the local CoLAB will be visible. 
 1: https://matplotlib.org/ 
+
+![Test](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/Visualisation.png)
