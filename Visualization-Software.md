@@ -1,5 +1,3 @@
-How it works why like this - perhaps future
-
 Visualisation
 So far, the only result that could be shown were a lot of lines of texts and numbers. 
 To easily show the location of the AGV’s in the network a visualisation is wanted.
