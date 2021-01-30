@@ -1,4 +1,4 @@
-The main goal of the housing is to pack all the individual parts of the CoLAB controller in one case. This way the CoLAB is compact and easy to install. the housing is designed in SolidWorks 2019 student edition and can be found in the [repository](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/tree/main/PhysicalSystem/3D_Models)
+The main goal of the housing is to pack all the individual parts of the CoLAB controller in one case. This way the CoLAB is compact and easy to install. The housing is designed in SolidWorks 2019 student edition and can be found in the [repository](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/tree/main/PhysicalSystem/3D_Models). The design was made in a way it can be easily 3D-printed. The STL files for 3D-printing are also in the [repository](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/tree/main/PhysicalSystem/3D_Models/CoLAB_Housing/STL)
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing.png)
 
