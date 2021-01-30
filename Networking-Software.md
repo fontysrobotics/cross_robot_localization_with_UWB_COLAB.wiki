@@ -1,4 +1,6 @@
-Locations
-tasks 
-messages
-explanation of method and how it works
+The CoLABs on different AGVs exchange information about their position, status, etc. To enable this mutual communication between the CoLABs, the CoLABs must be connected to a Wi-Fi network. Below is more information about the actual communication protocol and how the network can be set up.
+
+***
+## Communication Protocol
+
+The communication protocol with which the CoLABs communicate over a TCP / IP network is [MQTT](https://mqtt.org/). MQTT is a lightweight publish/subscribe messaging protocol designed for M2M (machine to machine) telemetry in low bandwidth environments. It was designed by Andy Stanford-Clark (IBM) and Arlen Nipper in 1999 for connecting Oil Pipeline telemetry systems over satellite. Although it started as a proprietary protocol it was released Royalty free in 2010 and became an OASIS standard in 2014. MQTT stands for MQ Telemetry Transport but previously was known as Message Queuing Telemetry Transport. MQTT is fast becoming one of the main protocols for IOT (internet of things) deployments.
