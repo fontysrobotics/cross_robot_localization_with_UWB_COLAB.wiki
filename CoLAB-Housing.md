@@ -26,7 +26,7 @@ The battery holder for the emergency batteries is mounted to the lid of the hous
 ***
 
 ## LEDs
-The housing has four LEDs on the side to indicate the status of the CoLAB. What these LEDs indicate can be customized.
+The housing has room for four 5mm LEDs on the side to indicate the status of the CoLAB. These LEDs are mounted with the help of 7mm LED holders. What these LEDs indicate can be customized.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20LEDs.png)
 
