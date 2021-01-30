@@ -12,7 +12,7 @@ The housing has a mounting place for a Raspberry Pi 4 model B. The Raspberry Pi 
 ***
 
 ## Power supply and charging PCB
-The PCB for supplying power to the CoLAB is mounted on three supports. The PCB is secured with three self-tapping screws. The PCB is mounted upsidedown in the housing to keep more room for connecting to the ports of the Raspberry Pi.
+The PCB for supplying power to the CoLAB is mounted on three supports. The PCB is secured with three self-tapping screws. The PCB is mounted upsidedown in the housing to keep more room for connecting to the ports of the Raspberry Pi. More information about the PCB can be found at [CoLAB Charging PCB](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Charging-PCB)
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20PCB.png)
 
