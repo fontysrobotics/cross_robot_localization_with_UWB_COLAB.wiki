@@ -4,8 +4,8 @@ The main goal of the housing is to pack all the individual parts of the CoLAB co
 
 ***
 
-## Singel board computer
-The housing has a mounting place for a Raspberry Pi 4 model B. The Raspberry Pi can be secured with four self-tapping screws. When the Raspberry is mounted, the four USB ports and the ethernet port can be accessed from the outside of the housing. The other ports and GPIO pins are accessible on the inside of the housing.
+## Single board computer
+The housing has a mounting place for a Raspberry Pi 4 model B. The Raspberry Pi can be secured with four self-tapping screws. When the Raspberry is mounted, the four USB ports and the ethernet port can be accessed from the outside of the housing. The other ports and GPIO pins are accessible on the inside of the housing. More information about the single board computer can be found at [CoLAB Controller](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Controller)
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20RPi.png)
 
