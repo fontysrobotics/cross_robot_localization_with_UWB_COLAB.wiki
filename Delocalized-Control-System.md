@@ -1,2 +1,4 @@
-How this can be set up in the future and implemented in the current system 
-this is the future of the project
+For setting up the network, the first thing that needs to be done is deciding how to control the network system. This chapter will discuss what can be improved to setting up the CoLAB network using UWB.
+
+This project uses two different AGVs (Mir100 and Omron LD 60) to test how the CoLAB receives the AGVs information and commands the AGVs to do some tasks.  It is recommended for the future project to set up the CoLAB with a delocalized control system method. Because with the delocalized control system, the CoLAB can control each AGV independently (each AGVs can receive a different task simultaneously). With the delocalized network, each AGV can determine a score for how efficiently it can complete a task.
+Furthermore, it is recommended to test the CoLAB with four different AGVs. Since one CoLAB can control four different AGVs at the same time with the delocalized control system method. 
