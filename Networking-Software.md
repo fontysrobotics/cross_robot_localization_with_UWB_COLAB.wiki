@@ -24,8 +24,9 @@ CRL/location:
         "location": [2.67,6.24],
         "orientation": 146
     }
+```
 
-
+```
 CRL/tasks:
     MQTT_Message = {
         "msg_type": "task",
@@ -55,7 +56,9 @@ CRL/tasks:
         "task_id": 0431,
         "sender": mir_01
         }
+```
 
+```
 CRL/messenger:
     MQTT_Message = {
         "receiver": omron_01,
