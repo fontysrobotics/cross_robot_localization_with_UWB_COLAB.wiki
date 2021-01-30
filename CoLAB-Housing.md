@@ -42,11 +42,11 @@ The housing has a rocker style power switch on the side to control the power for
 ## Fans
 
 
-The housing has a mounting place for two 30x30x10mm fans to keep the electronics cool. If less cooling power is needed, one or both fans can be replaced with partly open or completely closed covers. 
+The housing has a mounting place for two 30x30x10mm fans to keep the electronics cool. These fans are mounted with If less cooling power is needed, one or both fans can be replaced with partly open or completely closed covers. 
 
 ***
 
 ## Mounting holes
-The housing has four mounting holes to mount the housing with M4 Socket head cap screws.
+The housing has four mounting holes to mount the housing with M4 Socket head cap screws to an AGV.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20mounting.png)
