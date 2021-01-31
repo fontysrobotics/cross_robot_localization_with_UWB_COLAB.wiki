@@ -65,7 +65,7 @@ INSERT PIC
 
 The input point represents the location of the AGV the CoLAB device is on and the blue dot represents the location of another AGV. By passing along the relative angle and distance to the point, the coordinates on any system can be calculated.
 
-# Code
+### Code
 
 In order to implement this a software was code was written, to process the incoming information about other AGVs. The goal of the code is to find the distance and angle to any AGV that is in a defined range. This information will be collected to a list of AGVs that are in range. Only the AGVs in the range are included. This code runs every time a location message is received from another AGV.
 
