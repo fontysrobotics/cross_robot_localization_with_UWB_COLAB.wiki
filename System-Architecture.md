@@ -5,11 +5,11 @@ In the figure below, the connections between the different components as well as
 INSERT PIC
 
 From the diagram it is clear, that the CoLAB device includes a wired connection to the two tags, thus not incorporating them entirely. Each CoLAB system is attached and powered by an AGV. The connections and other concepts regarding the architecture will be detailed in the following.
-	# UWB Network
+# UWB Network
 The UWB network is used for localization. The network is made up of Anchors and Tags. The Anchors are used to give a live position to the tags. This is done through the Ultra-Wide Band. Thus, the tags receive a coordinate position value from the network, that can be read from the UWB device.
-        # UArt
+# UArt
 Using a UArt connection, the position values can be read from the UWB device. The Raspberry pi will do this for both tags at the same time.
-	# CoLAB Network
+# CoLAB Network
 The CoLAB network is the collection and connection of all CoLAB devices through Wifi. This is a delocalized network, as there is no master controller between the different CoLAB devices. Each CoLAB Device is always publishing and reading all other devices. The reading process can be selective to represent only the desired AGVs, on each AGV.
-	# Power Management
+# Power Management
 The CoLAB system will be powered of the AGV. From research it is known that the AGVs can provide 5, 12 or 24 Volts. Thus, a charging PCB  was designed that can charge the battery of the CoLAB on any of these voltages. The battery is then used to power the raspberry pi which in essence is the CoLAB device. 
