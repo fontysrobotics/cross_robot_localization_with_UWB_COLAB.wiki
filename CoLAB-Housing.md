@@ -50,3 +50,28 @@ The housing has a mounting place for two 30x30x10mm fans to keep the electronics
 The housing has four mounting holes to mount the housing with M4 Socket head cap screws to an AGV.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing%20mounting.png)
+
+***
+
+# Tag Holder
+
+In order to measure the position of the AGV, the UWB devices must be placed on the AGV and set up as Tags. Based on the test results of the device, 2 tags will be used to find the orientation of the AGV as well as to find the position more accurately using a mid-point analysis. On order to attach the devices at the front and back of the AGV, holders specifically for the UWB devices had to be created. These had to mount modularly to the AGV and fit the UWB devices appropriately.
+
+The same holder can be used to mount the anchors around the warehouse. However, it is important to note that a proper power source must be connected to each of them. The case does not include a battery holder. Having the power source will also decrease the time spent on changing the batteries once they die.
+
+## UWB device fitting
+There are 3 important design features about the tag holder that take care of the fit of the UWB device. First, the holes for fitting the Decawave PCB. There are 3 holes, these bolt on with an M3 screw. The second feature is the micro-USB port. This is cut out to make sure the plug fits. The last feature is the cut for the UWB chip. This is done to decrease interference as much as possible. This will provide a more accurate and stable reading.
+
+These features are all illustrated on the figure below.
+
+INSERT PICTURE FRONT
+
+This is all covered with the top lid of the holder, that can easily be removed, to interact with the board when necessary.
+
+## Modular Mounting
+
+To provide variable mounting options, the CoLAB device can be mounted with both a magnet and a Velcro strap. On the back of the tag holder, the mounting of the strap or magnet is possible in three places. This is illustrated below on the figure below.
+
+INSERT PICTURE OF BACK OF TAG HOLDER
+
+The three holes in the middle of the back allow perfect mounting positions using an m3 screw. (the Velcro should also be attached using a screw) The line of holes should be perpendicular to the ground when placed on the AGV for both back and front tag. The top (where the chip is mounted) of the UWB device should be facing up. 
