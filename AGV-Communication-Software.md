@@ -13,7 +13,7 @@ headers = {}
 headers['Content-Type'] = 'application/json'
 headers['Authorization'] = '***************' #This authorization key can be found at mir.com/help/api-documentation
 ```
-
+Below is an overview of the three types of requests used.
 ***
 
 ### GET /missions _(page 128)_
