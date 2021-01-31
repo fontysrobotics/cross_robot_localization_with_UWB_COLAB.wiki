@@ -27,4 +27,4 @@ Within this wiki page the relevant information regarding the CoLAB devices and t
 
 * **Future Possibilities** – The following chapter gives various possibilities on future features that can be implemented as part of the CoLAB system. The possibilities with the system will also be discussed in this chapter.
 
-**CoLAB Conclusion** – The pages within this section will summaries the features of the system as well as its limitations, thus providing a final overview of the CoLAB device.
+* **CoLAB Conclusion** – The pages within this section will summaries the features of the system as well as its limitations, thus providing a final overview of the CoLAB device.
