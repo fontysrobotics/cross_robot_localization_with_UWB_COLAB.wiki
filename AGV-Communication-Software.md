@@ -11,7 +11,7 @@ host = 'http://mir.com/api/v2.0.0/'
 # Fromat Headers
 headers = {}
 headers['Content-Type'] = 'application/json'
-headers['Authorization'] = '*****************'  #This authorization key can be found at mir.com/help/api-documentation
+headers['Authorization'] = '*****************' #This authorization key can be found at mir.com/help/api-documentation
 ```
 
 ***
