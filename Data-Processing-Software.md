@@ -1,4 +1,3 @@
-How and why - motivations benefits future 
 # Data Preprocessing
 After the Raspberry Pi has received the XY coordinates of the front and the rear tag and they have been appended in a list respectively, the data has to be processed before it is sent via the communication network and is used in any way. All code, presented in this subsection is part of the CoLAB_sendLocation.py file. [INCLUDE LINK]
 
@@ -61,7 +60,7 @@ On want part it is important to find the location to AGV to determine relative p
 
 In order to help determine this, the Location of each AGV in a pre-defined range will be found, by finding the distance and angle to the AGV. From this, the X and Y coordinates based on the AGVs location can be found. Using the preprogramed size or ‘footprint’ of the robot, which is received in the message from each AGV, the AGVs can be plotted on the map and considered as obstacles. The figure below illustrates the information on what information is represented for each AGV about the location of other AGVs
  
-INSERT PIC
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/constructangledistance.gif)
 
 The input point represents the location of the AGV the CoLAB device is on and the blue dot represents the location of another AGV. By passing along the relative angle and distance to the point, the coordinates on any system can be calculated.
 
