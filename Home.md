@@ -1,12 +1,17 @@
 
 ***
 As a solution to the localization of multi-vendor AGVs the CoLAB device was created. CoLAB stands for Communication and Localization Add on Board. The following wiki page will dive deeper into the designs and operations of this device.
+***
 # CoLAB Introduction
+
 INSERT PICTURE OF COLAB
-	A CoLAB device brings a method of communication to each AGV. By connecting the various CoLAB devices communication between various AGVs becomes possible. The main addition of the CoLAB device system is that it does not only provide a method of communication, but of localization. The localization will be done using Ultra Wide Band (UWB) technology. This is crucial as this way each vendor’s AGV is localised on the same independent coordinate system. 
+
+A CoLAB device brings a method of communication to each AGV. By connecting the various CoLAB devices communication between various AGVs becomes possible. The main addition of the CoLAB device system is that it does not only provide a method of communication, but of localization. The localization will be done using Ultra Wide Band (UWB) technology. This is crucial as this way each vendor’s AGV is localised on the same independent coordinate system. 
+
 This device thus has the potential to provide brand new solutions to two crucial problems, collision avoidance between AGVs and ultimately setting up a delocalized control system. Within this control system, each AGV would be determine on board whether it is in the most efficient state (battery, position, speed etc.) out of all AGVs to complete said task. In the end the AGV that would be most efficient at a task would complete it.
-Contents
-	Within this wiki page the relevant information regarding the CoLAB devices and the CoLAB localization network will presented. The 3 most components of the system will be elaborated on, namely the AGVs, the UWB devices used for localization and the CoLAB device. The system architecture and software o the localization network will also be presented. In the end there is significant information regarding the result and future possibilities of the system.
+
+# Contents
+Within this wiki page the relevant information regarding the CoLAB devices and the CoLAB localization network will presented. The 3 most components of the system will be elaborated on, namely the AGVs, the UWB devices used for localization and the CoLAB device. The system architecture and software o the localization network will also be presented. In the end there is significant information regarding the result and future possibilities of the system.
 
 	**AGV Information** – The pages in this section will discuss the relevant information used to connect the CoLAB device to AGVs. While all AGVs in general will be discussed, the two AGVs used in the final use case, the Mir100 and the Omron LD65 will be elaborated on in greater detail.
 
