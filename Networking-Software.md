@@ -26,8 +26,8 @@ paho-mqtt
 
 ## Example messages
 
+### CRL/location
 ```
-CRL/location:
     MQTT_Message = {
         "colab_id": mir_01,
         "location": [2.67,6.24],
@@ -35,8 +35,8 @@ CRL/location:
     }
 ```
 
+### CRL/tasks
 ```
-CRL/tasks:
     MQTT_Message = {
         "msg_type": "task",
         "task_id": 0431,
@@ -66,9 +66,8 @@ CRL/tasks:
         "sender": mir_01
         }
 ```
-
+### CRL/messenger
 ```
-CRL/messenger:
     MQTT_Message = {
         "receiver": omron_01,
         "message": hello,
