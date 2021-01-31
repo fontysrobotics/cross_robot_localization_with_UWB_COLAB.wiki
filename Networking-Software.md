@@ -15,11 +15,16 @@ Each CoLAB is a MQTT client and is a publisher and subscriber at the same time. 
 
 There are currently three topics in use: CRL/location, CRL/tasks, CRL/messenger. Each topic has its own use. In the location topic will all the locations of the CoLABs be shared. This way every CoLAB is aware of the location of the others. In the tasks topics are tasks send for the AGVs to execute. Currently only a demo is implemented to show the possibilities with this topic. The messenger topic is used for communication between the CoLABs or between the CoLABs and an admin client. This topic can be used for communication between two individual CoLABs based on there specific CoLAB ID. Also specific function can be programmed for example getting the AGVs battery percentage when getBattery is send to the CoLAB in the messenger topic.
 
+
+***
+
 To add:
 paho-mqtt
 
 
-The messages send in these topics are listed below:
+***
+
+## Example messages
 
 ```
 CRL/location:
