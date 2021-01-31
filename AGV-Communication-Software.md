@@ -1,7 +1,7 @@
 ## RestAPI 
 Currently the communication between the CoLAB and (MiR100) AGV is done with the help of RestAPI. RestAPI is a HTTP based protocol to send and receive information. This is done using GET, PUT, POST and DELETE requests. It is possible to get information from the AGV and to send commands to the AGV. The three types of requests that are currently used are listed below with more information about the specific request. A complete overview of the RestAPI can be found in [mir_mir100_rest_api_2100.pdf](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/AGV_information/User_Manual_MiR/mir_mir100_rest_api_2100.pdf).
 
-To send the requests using Python, this [requests library](https://pypi.org/project/requests/) is used. To be able to send requests, a number of default values must first be set. These are: the host address of the RestAPI and the standard header for the messages.
+To send the requests using Python, the [requests library](https://pypi.org/project/requests/) is used. To be able to send requests, a number of default values must first be set. These are: the host address of the RestAPI and the standard header for the messages.
 ```
 import requests
 
