@@ -2,7 +2,7 @@ The CoLAB devices are connected to something called the CoLAB system. This syste
 
 In the figure below, the connections between the different components as well as different networks can be observed. This is the main architecture of the CoLAB system.
  
-INSERT PIC
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/System%20Architecture.PNG)
 
 From the diagram it is clear, that the CoLAB device includes a wired connection to the two tags, thus not incorporating them entirely. Each CoLAB system is attached and powered by an AGV. The connections and other concepts regarding the architecture will be detailed in the following.
 ### UWB Network
