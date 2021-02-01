@@ -4,6 +4,7 @@ The system uses the Two-Way Ranging method to communicate. This method works sim
 ```
 𝑇𝑜𝐹 = ((𝑇𝑅𝑅− 𝑇𝑆𝑃) − ( 𝑇𝑆𝑅−𝑇𝑅𝑃) + ( 𝑇𝑅𝐹−𝑇𝑆𝑅) − ( 𝑇𝑆𝐹−𝑇𝑅𝑅))/ 4
 ```
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/pic%201.jpg)
  
 To determine the location of a UWB tag, the trilateration method was used. This method can be understood with the figure below. This method then find the intersecting point of 3 circles with the distance of each anchor to the tag as the radius of the respected circle. Because of this, the tag needs to send out polls to a minimum of 3 anchor nodes. By getting the distance between the tag and the anchor nodes, the UWB device would process the information into localization data using this formula:
 ```
