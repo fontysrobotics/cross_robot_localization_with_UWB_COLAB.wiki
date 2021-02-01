@@ -32,9 +32,9 @@
 # Software Solution
 
 * [Main System Tasks](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Main-System-Tasks)
-* [Main Software Flow Chart](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Main-Software-Flow-Chart)
 
-## Software Explanation
+
+### Software Explanation
 
 * [Networking Software](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Networking-Software)
 * [Uart Software](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Uart-Software)
@@ -46,7 +46,6 @@
 
 * [Test Scenario 1](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Test-Scenario-1)
 * [Test Scenario 2](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Test-Scenario-2)
-* [Test Scenario 3](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Test-Scenario-3)
 
 # Future Possibilities
 
