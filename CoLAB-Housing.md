@@ -64,7 +64,7 @@ There are 3 important design features about the tag holder that take care of the
 
 These features are all illustrated on the figure below.
 
-INSERT PICTURE FRONT
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/HoldTop.PNG)
 
 This is all covered with the top lid of the holder, that can easily be removed, to interact with the board when necessary.
 
@@ -72,6 +72,6 @@ This is all covered with the top lid of the holder, that can easily be removed, 
 
 To provide variable mounting options, the CoLAB device can be mounted with both a magnet and a Velcro strap. On the back of the tag holder, the mounting of the strap or magnet is possible in three places. This is illustrated below on the figure below.
 
-INSERT PICTURE OF BACK OF TAG HOLDER
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/HoldBot.PNG)
 
 The three holes in the middle of the back allow perfect mounting positions using an m3 screw. (the Velcro should also be attached using a screw) The line of holes should be perpendicular to the ground when placed on the AGV for both back and front tag. The top (where the chip is mounted) of the UWB device should be facing up. 
