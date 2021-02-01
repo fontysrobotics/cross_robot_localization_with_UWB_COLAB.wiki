@@ -28,5 +28,7 @@ When a dot appears on the point 0,2 (2 meters in front of the local AGV) this re
 When this other AGV’s move, the dots will move as well. 
 With this plot the location of the all of the AGV’s relative to the local CoLAB will be visible. 
 
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/Visualisation.png)
+
 
 
