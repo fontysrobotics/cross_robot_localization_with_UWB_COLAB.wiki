@@ -1,1 +1,0 @@
-Explain the flow chart and thus the code
