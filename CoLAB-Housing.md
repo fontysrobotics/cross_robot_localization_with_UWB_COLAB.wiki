@@ -55,7 +55,7 @@ The housing has four mounting holes to mount the housing with M4 Socket head cap
 
 # Tag Holder
 
-In order to measure the position of the AGV, the UWB devices must be placed on the AGV and set up as Tags. Based on the test results of the device, 2 tags will be used to find the orientation of the AGV as well as to find the position more accurately using a mid-point analysis. On order to attach the devices at the front and back of the AGV, holders specifically for the UWB devices had to be created. These had to mount modularly to the AGV and fit the UWB devices appropriately.
+In order to measure the position of the AGV, the UWB devices must be placed on the AGV and set up as Tags. Based on the test results of the device, 2 tags will be used to find the orientation of the AGV as well as to find the position more accurately using a mid-point analysis. On order to attach the devices at the front and back of the AGV, [holders](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/tree/main/PhysicalSystem/3D_Models/Tag_Holder) specifically for the UWB devices had to be created. These had to mount modularly to the AGV and fit the UWB devices appropriately.
 
 The same holder can be used to mount the anchors around the warehouse. However, it is important to note that a proper power source must be connected to each of them. The case does not include a battery holder. Having the power source will also decrease the time spent on changing the batteries once they die.
 
