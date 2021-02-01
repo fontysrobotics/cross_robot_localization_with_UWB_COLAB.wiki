@@ -12,7 +12,7 @@ In the CoLAB device, the controller is where everything happens. It handles the 
 
 To select the controller that fits best, a selection of them were compared based on the previously defined requirements. In the following table, the summary of the properties of the chosen controllers can be found.
 
-|Controller	|Raspberry Pi 3	|ESP 32	|Arduino Uno|
+|Controller	|[Raspberry Pi 3](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Microcontroller_Datasheet/rpi_DATA_2711_1p0_preliminary.pdf)	|[ESP 32](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Microcontroller_Datasheet/esp32_datasheet_en.pdf)	|[Arduino Uno](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Microcontroller_Datasheet/Arduino-A000066-datasheet.pdf)|
 | ------------- | ------------- | ------------- | ------------- |
 |UArt and SPI	|Yes	|Yes	|Yes|
 |Processing Power|	|	|	|
