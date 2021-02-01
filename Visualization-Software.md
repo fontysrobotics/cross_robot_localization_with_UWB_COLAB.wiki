@@ -20,7 +20,7 @@ Using the matplotlib library a window with a graph inside could be created. The 
 The graph in this window contains 2 axis: The x axis and the y axis. The point with coordinate 0,0 is in the middle of the plot. 
 This point represents the local CoLAB unit.
  
-![Test](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/Visualisation.png)
+!(https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/Visualisation.png)
 
 To best interpret this visualisation look at the situation from above. The point 0,0 on the graph is the location of the local AGV. 
 Any number of dots can appear on this graph. These points represent AGV’s nearby. 
