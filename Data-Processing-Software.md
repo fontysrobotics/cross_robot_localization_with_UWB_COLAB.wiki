@@ -66,7 +66,7 @@ The input point represents the location of the AGV the CoLAB device is on and th
 
 ### Code
 
-In order to implement this a software was code was written, to process the incoming information about other AGVs. The goal of the code is to find the distance and angle to any AGV that is in a defined range. This information will be collected to a list of AGVs that are in range. Only the AGVs in the range are included. This code runs every time a location message is received from another AGV.
+In order to implement this, an [algorithm](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Software/CoLAB_main.py) was written, to process the incoming information about other AGVs. The goal of the code is to find the distance and angle to any AGV that is in a defined range. This information will be collected to a list of AGVs that are in range. Only the AGVs in the range are included. This code runs every time a location message is received from another AGV.
 
 Initially the variables and the desired range the AGVs should be mapped in is defined. This is done in meters as the Input location received from the UWB localization system is also received in meters. The boundary position is found to the position of the AGV that the code is running on. The boundary in this case is set to 100 meters.
 ```
@@ -119,4 +119,4 @@ The code also has the possibility to print the list of AGVs in range and their d
             # display the current AGVMap list
             if debugPrints == True: print('AGVs within', boundRange, 'meters:', AGVMap)
 ```
-# Useful Links to Repository 
+
