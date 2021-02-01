@@ -1,7 +1,3 @@
-Talk about tests conducted and why
-results
-limitations of device in similar scenarios to ours
-
 # Aim of testing 
 The aim of this test is to investigate how the Decawave device performs when it is put on a moving AGV.
 # Test set up 
