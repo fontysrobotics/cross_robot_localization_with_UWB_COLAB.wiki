@@ -3,8 +3,8 @@ First pick a point which will be 0,0. This can be an anchor. Place the anchors i
 
 ## Setting up the network using the Decawave DRTLS manager.
 The first step to set up the UWB devices and create a network is to download the app.
-The newest version of the app can be found on the website of decawave. 
-A version of the app is included in the repository. This is an .apk file. This means that it is an android app.
+The newest version of the app can be found on the [website](https://www.decawave.com/product/mdek1001-deployment-kit/) of decawave. 
+A version of the app is included in the [repository](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/UWB_Documentation/DRTLS_Manager_R2.apk). This is an .apk file. This means that it is an android app.
 The app uses Bluetooth for communication between the phone and the UWB devices. You need to give the app permission to use Bluetooth on your phone. 
 If you do not the app will not detect any UWB devices.
 
@@ -55,4 +55,4 @@ The figure below explains what these icons mean.
 
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/DRTLSmanagerIconDescription.png)
 
-REFERENCE TO MANUAL OF OTHER SETTINGS OR JUST OF THE MANUAL OF THE APP. 
+
