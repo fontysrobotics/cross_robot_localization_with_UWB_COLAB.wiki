@@ -12,3 +12,4 @@ To determine the location of a UWB tag, the trilateration method was used. This 
 ```
 Where x_i and y_i are the coordinates of anchor number i, x and y are the coordinates of the tag.
   
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/pic%202.jpg)
