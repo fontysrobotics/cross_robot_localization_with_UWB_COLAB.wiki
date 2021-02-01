@@ -14,7 +14,6 @@ To overcome this issues a more mathematical library has been chosen.
 The chosen library is matplotlib. 
 According to its website:  
 
-[Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python.](http://matplotlib.org)
 
 Using the matplotlib library a window with a graph inside could be created. The figure below shows this window. The graph in this window contains 2 axis: The x axis and the y axis. The point with coordinate 0,0 is in the middle of the plot. This point represents the local CoLAB unit.
  
