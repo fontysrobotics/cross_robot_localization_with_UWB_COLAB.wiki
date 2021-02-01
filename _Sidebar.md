@@ -45,7 +45,6 @@
 # Test Results Evaluation
 
 * [Test Scenario 1](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Test-Scenario-1)
-* [Test Scenario 2](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/Test-Scenario-2)
 
 # Future Possibilities
 
