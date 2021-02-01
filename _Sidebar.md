@@ -19,7 +19,7 @@
 
 # CoLAB Information
 
-* [CoLAB Charging PCB](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Charging-PCB)
+* [CoLAB Power Distribution Board](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Charging-PCB)
 * [CoLAB Controller](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Controller)
 * [CoLAB Housing](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Housing)
 * [CoLAB Additional Components](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/wiki/CoLAB-Additional-Components)
