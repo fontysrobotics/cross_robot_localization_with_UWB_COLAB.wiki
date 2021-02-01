@@ -46,7 +46,7 @@ The figure below will show the LTC4415EMSE package.
 ***
 
 ## Component List
-This subchapter will show the component list to build the CoLAB Charging PCB.
+This subchapter will show the [component list](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/PhysicalSystem/PCB_Design/Components_List/Component%20List.xlsx) to build the CoLAB Charging PCB.
 | Components  | Description |
 | ------------- | ------------- | 
 | Resistor NTC (Negative Temperature Components) | 10KΩ |
