@@ -8,6 +8,7 @@ In order to test whether the system was working properly and if the visualizatio
 
 # Results
 
+The results can be observed in [this video.](https://youtu.be/OL2zPpgB9QE) The video shows what happened and the graph of what the CoLAB attached to the table sees while the AGVs are moving. The messages received and sent by the AGV can also be seen on the screen. 
 INSERT VIDEO OF RESULTS FROM HOME TESTING 
 
 # Evaluation
