@@ -1,5 +1,5 @@
 # Data Preprocessing
-After the Raspberry Pi has received the XY coordinates of the front and the rear tag and they have been appended in a list respectively, the data has to be processed before it is sent via the communication network and is used in any way. All code, presented in this subsection is part of the CoLAB_sendLocation.py file. [INCLUDE LINK]
+After the Raspberry Pi has received the XY coordinates of the front and the rear tag and they have been appended in a list respectively, the data has to be processed before it is sent via the communication network and is used in any way. All code, presented in this subsection is part of the [CoLAB_sendLocation.py](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Software/CoLAB_sendLocation.py) file.
 
 The Data processing algorithm begins with calculating the average of the XY coordinate values of each tag within a 1s time frame. The Decawave device is sampling with a frequency of 10 Hz or one sample each 0.1s. The issue is that because the CoLAB will be put on a moving system, using such a sampling rate generates a lot of data points that are somewhat inaccurate and not really useful. It has been decided to take the average of each 10 measurements, so that the noise, introduced by the inaccurate samples is filtered out, but the speed is not decreased by a huge factor. The figure below presents the lines of code that take care of the averaging. 
 ```
@@ -26,7 +26,7 @@ Another feature, sent in the communication channel, is the orientation of the ro
             # find orientation
             preProcessedOrientation = math.atan2((frontTagY-rearTagY), (frontTagX-rearTagX)) * 180/math.pi
 ``` 
-Additionally, an accuracy variable has been added in the data to be sent in the MQTT topic. It is calculated, by finding the absolute value of the error between the calculated distance between the tags and the actual distance, which is manually measured beforehand and included in the config file[Note:LINK THE FILE]. Both distances are in centimetres. 
+Additionally, an accuracy variable has been added in the data to be sent in the MQTT topic. It is calculated, by finding the absolute value of the error between the calculated distance between the tags and the actual distance, which is manually measured beforehand and included in the [config file](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Software/CoLAB_config.py). Both distances are in centimetres. 
 
 The figure below presents the lines of code, which deal with the accuracy calculation.
 ```
