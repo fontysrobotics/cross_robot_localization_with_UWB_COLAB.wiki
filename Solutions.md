@@ -1,4 +1,4 @@
-Conclusion on solutions implemented
+Within the following chapter the solutions the CoLAB system brings will be explained. The following list provides a summary of all the features implemented in the CoLAB device.
 
 * At the end of this project a functional cross- robot localisation system, named CoLAB, has been created . The system is meant to be compatible with multiple brands of AGV robots and can obtain valuable information about them, using UWB devices (Decawave). Example of obtained information is localisation and orientation of the AGV, to which the CoLAB is assigned, and measurement accuracy error. This information is then published on a communication network and can be accessed by other CoLABs. 
 
