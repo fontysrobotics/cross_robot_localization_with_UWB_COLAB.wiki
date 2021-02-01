@@ -11,5 +11,9 @@ We have the network, the CoLAB unit, the UWB device and the AGV.
 
 The network represents all the information that can be retrieved from the MQTT broker. 
 
+On the bottom of the diagram an alternative course of action has been added. 
+This is an action that could not yet be tested. 
+This course of action describes the communication used when the server wants to give a task to the AGV.
+
 ![UML sequence chart](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/UML%20sequence%20chart%20CoLAB.png)
 
