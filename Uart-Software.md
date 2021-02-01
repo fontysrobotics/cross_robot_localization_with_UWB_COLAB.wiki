@@ -1,8 +1,13 @@
 There are many options to access the UWB device for location data. The two communication protocols that was explored are UART serial and SPI. The advantage and disadvantages of both protocols will be discussed below.
+
 SPI is the first type of communication protocol that was researched. The data flow of SPI is continuous as there is no start or stop bit. This could be seen as both good and bad impact. SPI boast a faster speed for communication messages thanks to the continuous flow. But since there is no stop bit, no acknowledgement could be confirmed which mean data could be lost without the knowledge of the system. As there are separate MISO and MOSI line, data can be transfer and receive at the same time. However, SPI requires a dedicated UWB device, besides the two tags, acting as a listener to be able to receive location information. This listener could lead to interference. Although this have not been tested but if two tags are placed within 15 centimetres of each other, the error margin is more significant. Also, since there is no parity bit, SPI cannot error check messages its receiving.
+
 UART serial is the second choice and the communication protocol that was used in this project. UART is simpler to operate than SPI as it uses USB connection to communicate. One drawback of UART is the message size, a maximum of only 9 bits of data. Because the data require a stop bit from 9 bits of data, transfer rate is limited. But with the stop bit, the system can acknowledge if the data arrives correctly. Also, by using parity bit, the system can error check messages before receiving.
+
 For the connection between the CoLAB’s raspberry pi and the UWB chip, UART serial was the chosen protocol. No extra listener is required. Since the location data transferred is small, UART 9-bits data size is more than sufficient to send. As the two tags requires power through USB, combining power and communication is also a reason to choose UART.
+
 # Explanation of UART serial code
+
 The code below is within the config of the main sendLocation function and is used to set up serial config for both tags such as the correct baud rate that the UWB chip uses. The code also set up the size of the message with eight bits of data and one stop bit. Next, in order to access the UWB’s UART API through serial, a double-tapping of the enter key is needed to. With this, all necessary configuration for serial read to receive information is done.
 ``` 
     #Front tag serial config
