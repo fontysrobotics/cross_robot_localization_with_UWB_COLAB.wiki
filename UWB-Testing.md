@@ -1,4 +1,4 @@
-# Aim of testing 
+# Aim 
 The aim of this test is to investigate how the Decawave device performs when it is put on a moving AGV.
 # Test set up 
 A UWB network has been established. The network consists of two tags, four anchors and one listener, which in this case is a smartphone. The anchors have been placed in a rectangular area, 9.7x10 m, and at a height of 2.5m. The tags are then put on the top plate of the MiR 100, at a distance of 65.4 cm between each other.
@@ -8,7 +8,7 @@ A UWB network has been established. The network consists of two tags, four ancho
 # Test procedure
 After the UWB network has been set up and a mission has been uploaded to the MiR 100, the movement is initialised. While the robot is executing its task, the result from the listener is monitored and when it has reached its final goal the log files are generated. Additionally, videos of the movement execution and the position on the pre-generated map from the MiR are recorded.
 # Pre-processing data
-In order to get valuable information from the outcome of the testing, first the obtained data has been pre-processed. 
+In order to get valuable information from the outcome of the testing, first the obtained data has been [pre-processed](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/tree/main/Testing/UWB_testing). 
 In the beginning and the end of the recording of data, only one tag is sending its location to the listener. These data samples are filtered out. For the creation of the Normal distributions, the data sets are normalised.
 # Results and Conclusions
 The trajectories that have been tested are: A square, a cross, straight line and stationary position. In this section, only the cross trajectory results will be presented. For more information check the Test Files and videos [ADD LINK].
