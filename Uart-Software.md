@@ -8,7 +8,7 @@ For the connection between the CoLAB’s raspberry pi and the UWB chip, UART ser
 
 # Explanation of UART serial code
 
-The code below is within the config of the main sendLocation function and is used to set up serial config for both tags such as the correct baud rate that the UWB chip uses. The code also set up the size of the message with eight bits of data and one stop bit. Next, in order to access the UWB’s UART API through serial, a double-tapping of the enter key is needed to. With this, all necessary configuration for serial read to receive information is done.
+The code below is within the config of the main [sendLocation](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Software/CoLAB_sendLocation.py) function and is used to set up serial config for both tags such as the correct baud rate that the UWB chip uses. The code also set up the size of the message with eight bits of data and one stop bit. Next, in order to access the UWB’s UART API through serial, a double-tapping of the enter key is needed to. With this, all necessary configuration for serial read to receive information is done.
 ``` 
     #Front tag serial config
     serFront = serial.Serial()
