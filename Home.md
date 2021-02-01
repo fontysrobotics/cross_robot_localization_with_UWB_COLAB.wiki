@@ -4,7 +4,7 @@ As a solution to the localization of multi-vendor AGVs the CoLAB device was crea
 ***
 # CoLAB Introduction
 
-INSERT PICTURE OF COLAB
+![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/CoLAB%20Housing.png)
 
 A CoLAB device brings a method of communication to each AGV. By connecting the various CoLAB devices communication between various AGVs becomes possible. The main addition of the CoLAB device system is that it does not only provide a method of communication, but of localization. The localization will be done using Ultra Wide Band (UWB) technology. This is crucial as this way each vendor’s AGV is localised on the same independent coordinate system. 
 
