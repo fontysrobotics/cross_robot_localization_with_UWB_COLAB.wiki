@@ -1,4 +1,5 @@
-## Info about the physical network
+## Setting up the anchors
+First pick a point which will be 0,0. This can be an anchor. Place the anchors in such a way that the tag will always remain between at least 3 anchors. When using 4 anchors a square would be a good shape.The position of the anchors should be measured as accurately as possible. The position of the anchors is a very important value since these determine the location of the tags used in the network.
 
 ## Setting up the network using the Decawave DRTLS manager.
 The first step to set up the UWB devices and create a network is to download the app.
