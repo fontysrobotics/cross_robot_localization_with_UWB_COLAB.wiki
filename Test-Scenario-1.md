@@ -8,7 +8,7 @@ In order to test whether the system was working properly and if the visualizatio
 
 # Results
 
-INSERT VIDEO OF RESULTS FROM HOME TESTING
+INSERT VIDEO OF RESULTS FROM HOME TESTING 
 
 # Evaluation
 
