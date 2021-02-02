@@ -1,6 +1,9 @@
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/WhatsApp%20Image%202021-01-27%20at%2012.03.13.jpeg)
+
 To make CoLAB compatible with as many AGV’s as possible it must be considered that not all AGV’s will have the power output and thus will have to be converted to a suitable 5 volts for the Rasberry PI. CoLAB should also have a reserve battery in case of the AGV running out of power.
+
 # The design
+
 Due to the required features for CoLAB’s power distribution board 3 functions will have to be designed: DC-to-DC step-down converter, battery charging, and power selection.
 
 # DC-to-DC step-down converter
@@ -20,26 +23,30 @@ Now the input is converted to 5 volts anf the batteries are properly charged the
 Now that all individual blocks have been designed it is possible to create one schematic with all blocks (Figure X)
 The component values can be found below.
 
-Name	Component
-C1	Capacitor 680μF
-C2	Capacitor 220μF
-C3	Capacitor 1.5nF
-C4	Capacitor 10 μF
-C5	Capacitor 4.7μF
-L1	Coil 47μH*
-R1	Resistor 4.42KΩ
-R2	Resistor NTC 10KΩ
-R3	Resistor 115Ω
-R4	Resistor 576Ω
-R5	Resistor 330Ω
-R6	Resistor 330Ω
-R7	Resistor 100KΩ
-R8	Resistor 100KΩ
-R9	Resistor 124Ω
-R10	Resistor 124Ω
-D1	Diode 1N5824
-D2	LED 0.7Vf
-D3	LED 0.7Vf
+|Name	|Component|
+| ------------- | ------------- |
+|C1	|Capacitor 680μF|
+|C2	|Capacitor 220μF|
+|C3	|Capacitor 1.5nF|
+|C4	|Capacitor 10 μF|
+|C5	|Capacitor 4.7μF|
+|L1	|Coil 47μH*|
+|R1	|Resistor 4.42KΩ|
+|R2	|Resistor NTC 10KΩ|
+|R3	|Resistor 115Ω|
+|R4	|Resistor 576Ω|
+|R5	|Resistor 330Ω|
+|R6	|Resistor 330Ω|
+|R7	|Resistor 100KΩ|
+|R8	|Resistor 100KΩ|
+|R9	|Resistor 124Ω|
+|R10	|Resistor 124Ω|
+|D1	|Diode 1N5824|
+|D2	|LED 0.7Vf|
+|D3	|LED 0.7Vf|
+
 *L1 is 47μH to allow up to 40 volts input.
+
 Now that the schematic has been designed it can be designed as a PCB. The restriction for the PCB is that it must fit within 60mm by 90mm. The design for the PCB can be found in (FILE FOR PCB)
+
 ![](https://github.com/fontysrobotics/cross_robot_localization_with_UWB_COLAB/blob/main/Wiki_Images/MicrosoftTeams-image%20(1).png)
